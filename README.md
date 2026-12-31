@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+![Fest Fusion](.github/card.svg)
 
-# Run and deploy your AI Studio app
+# Fest Fusion
 
-This contains everything you need to run your app locally.
+College tech fest site with countdown and registration.
 
-View your app in AI Studio: https://ai.studio/apps/079b43c2-4608-4cf6-8a43-e6a6541b5b52
+[All projects](https://github.com/Kevin-Parekh/) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/)
 
-## Run Locally
+## Overview
 
-**Prerequisites:**  Node.js
+An event site concept for a college tech fest with hackathon, robotics, AI and esports tracks.
 
+## Key Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Live countdown
+2. Event schedule and highlights
+3. Registration form modal
+
+## Tech Stack
+
+`React` `TypeScript` `Tailwind CSS` `Motion`
+
+## Skills Learnt
+
+| Area | What this project covers |
+| :-- | :-- |
+| React | Timers, modals and form state |
+| Animation | Motion based transitions |
+| Event UX | Path from discovery to registration |
+
+## Getting Started
+
+```bash
+git clone https://github.com/Kevin-Parekh/FEST-FUSION.git
+cd FEST-FUSION
+npm install
+npm run dev
+```
+
+Requires Node.js 18 or newer.
+
+## Author
+
+**Kevin Parekh**, I.T engineer and AI trainer, Bhavnagar, Gujarat, India
+
+[GitHub](https://github.com/Kevin-Parekh) | [LinkedIn](https://www.linkedin.com/in/kevin-parekh-a425013b2/) | [TICL Academy](https://academy.ticl.in)
